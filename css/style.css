@@ -267,3 +267,38 @@ body::before {
     box-shadow: 0 6px 20px rgba(0, 188, 212, 0.4);
     color: #00acc1;
 }
+
+/* CAIE grid */
+.caie-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* CAIE tiles (buttons) */
+.caie-tile {
+    flex: 1 1 250px;
+    padding: 30px;
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #0277bd;
+    text-decoration: none;
+
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(8px);
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0, 188, 212, 0.25);
+    transition: all 0.3s ease;
+}
+
+/* Hover animation */
+.caie-tile:hover {
+    transform: translateY(-6px) scale(1.03);
+    background-color: rgba(0, 188, 212, 0.2);
+    color: #00acc1;
+    box-shadow: 0 8px 25px rgba(0, 188, 212, 0.5);
+}
+
